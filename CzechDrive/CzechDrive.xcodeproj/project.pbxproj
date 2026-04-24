@@ -1,0 +1,450 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08F73C5713AD20CA4974D97C /* ShaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A9C3D79733958105A1A019 /* ShaderView.swift */; };
+		0BA394E0BDC9EC2CC205723D /* SRReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F58931F28B655B0332B9CCA7 /* SRReview.swift */; };
+		0E6AC98864AFA905C7969225 /* questions.json in Resources */ = {isa = PBXBuildFile; fileRef = CDE2FB0340DBC5E7BF0EB346 /* questions.json */; };
+		1AC220D5B4DBDDCD1BE3C614 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5655296F4EF5E7E0E2D87E74 /* DesignTokens.swift */; };
+		30F4299CC0426A0D98C87A4B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F536260ECC8BB6A7A5A9A08F /* Theme.swift */; };
+		31302A61EDFF18E1C51B9A56 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C2B39818F7E34D25270CA7 /* ResultView.swift */; };
+		3577BA49863EF63FC021D40E /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F6A3C85772FCEB3465C9A38 /* QuizView.swift */; };
+		394FBA2DEC3D2905DF45FC39 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8B1F70C83CBD45BBB32BE5C /* Persistence.swift */; };
+		4056B301DE2F4DF8082546FA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22DB73735DD73FB187E052A4 /* ContentView.swift */; };
+		4518965A95EF286F9DCBBCAE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4F95A4D7B71D528923B3FA60 /* Assets.xcassets */; };
+		6A3FF4FEE56F9F3F3893102E /* QuizSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B02B2A6D20CCA42F65DC589 /* QuizSession.swift */; };
+		6C6A2FAA20127316FE19B1C6 /* RomanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440E4A38595CE3DF3B9982FD /* RomanView.swift */; };
+		6F026F7232C5DF38FAF3F022 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50962577B46267BFC463476D /* AppSettings.swift */; };
+		71822B57076F6DFBC438F23E /* DataImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA6B5566A962951D2F11077 /* DataImporter.swift */; };
+		747075BDDE883F0DA18039E9 /* CzechDriveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0AA2A5CD75983670DEA9E8 /* CzechDriveApp.swift */; };
+		775D9D3E359D691BDC436606 /* Translator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409393340BD9E198DA6E20E2 /* Translator.swift */; };
+		98A6A9D71FB503754814339C /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC93899E437D3B764CB3EE4F /* Question.swift */; };
+		A83AA33BC29B7324C2E8F84E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9DC6569961B04A4B345DC8 /* SettingsView.swift */; };
+		A89AC21699AB395868E6E71D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 09BC8D8E7E7EAC0E34D779FC /* LaunchScreen.storyboard */; };
+		B509007B14C542EBFF9CB435 /* AppIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA47B15829D7EF903FB15C42 /* AppIcon.swift */; };
+		BDFC8BCCBBD19690EF521B74 /* RWComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135FF68BD78DEA18A87AD097 /* RWComponents.swift */; };
+		C2169439F854911BEDE1AE07 /* QuizShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1ACA2F2A608797B7B96F7D21 /* QuizShaders.metal */; };
+		C6C2335103C79779BB758F96 /* QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B5E3C215681D8D8AFE7C8F /* QuizEngine.swift */; };
+		D4C73F1CB68EC066187302BB /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14E34ABEBF7DE66056044B8 /* JournalView.swift */; };
+		F6DDB5A6692E21D6014171E9 /* SRScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7854FE4E14442E549218966A /* SRScheduler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07C2B39818F7E34D25270CA7 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		09BC8D8E7E7EAC0E34D779FC /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		135FF68BD78DEA18A87AD097 /* RWComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RWComponents.swift; sourceTree = "<group>"; };
+		1ACA2F2A608797B7B96F7D21 /* QuizShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = QuizShaders.metal; sourceTree = "<group>"; };
+		22DB73735DD73FB187E052A4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2B02B2A6D20CCA42F65DC589 /* QuizSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSession.swift; sourceTree = "<group>"; };
+		3BE275D1BE19B3949A32DEBB /* CzechDrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CzechDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		409393340BD9E198DA6E20E2 /* Translator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Translator.swift; sourceTree = "<group>"; };
+		440E4A38595CE3DF3B9982FD /* RomanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RomanView.swift; sourceTree = "<group>"; };
+		4F95A4D7B71D528923B3FA60 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		50962577B46267BFC463476D /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		51B5E3C215681D8D8AFE7C8F /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngine.swift; sourceTree = "<group>"; };
+		5655296F4EF5E7E0E2D87E74 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		76A9C3D79733958105A1A019 /* ShaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderView.swift; sourceTree = "<group>"; };
+		7854FE4E14442E549218966A /* SRScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRScheduler.swift; sourceTree = "<group>"; };
+		8F6A3C85772FCEB3465C9A38 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		A8B1F70C83CBD45BBB32BE5C /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		AC93899E437D3B764CB3EE4F /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		B14E34ABEBF7DE66056044B8 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		BAA6B5566A962951D2F11077 /* DataImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataImporter.swift; sourceTree = "<group>"; };
+		BB9DC6569961B04A4B345DC8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CA47B15829D7EF903FB15C42 /* AppIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIcon.swift; sourceTree = "<group>"; };
+		CDE2FB0340DBC5E7BF0EB346 /* questions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions.json; sourceTree = "<group>"; };
+		CE0AA2A5CD75983670DEA9E8 /* CzechDriveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CzechDriveApp.swift; sourceTree = "<group>"; };
+		F536260ECC8BB6A7A5A9A08F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F58931F28B655B0332B9CCA7 /* SRReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRReview.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2D5429FDC69E56A12D0BEE90 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				BAA6B5566A962951D2F11077 /* DataImporter.swift */,
+				51B5E3C215681D8D8AFE7C8F /* QuizEngine.swift */,
+				7854FE4E14442E549218966A /* SRScheduler.swift */,
+				409393340BD9E198DA6E20E2 /* Translator.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		41F30BBD8DDDE76AB31A3A3A /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				1ACA2F2A608797B7B96F7D21 /* QuizShaders.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		5395D1C6EC7C23452DC6E1EF /* CzechDrive */ = {
+			isa = PBXGroup;
+			children = (
+				4F95A4D7B71D528923B3FA60 /* Assets.xcassets */,
+				CE0AA2A5CD75983670DEA9E8 /* CzechDriveApp.swift */,
+				09BC8D8E7E7EAC0E34D779FC /* LaunchScreen.storyboard */,
+				ECDFBAC2276EB746F28BADB3 /* Design */,
+				2D5429FDC69E56A12D0BEE90 /* Engine */,
+				5E727FAA21E5961043E723D2 /* Models */,
+				A7A29758F1A51D821AFA4F9D /* Resources */,
+				41F30BBD8DDDE76AB31A3A3A /* Shaders */,
+				D48831A8D7B66A6684B0CC9A /* Views */,
+			);
+			path = CzechDrive;
+			sourceTree = "<group>";
+		};
+		5E727FAA21E5961043E723D2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AC93899E437D3B764CB3EE4F /* Question.swift */,
+				2B02B2A6D20CCA42F65DC589 /* QuizSession.swift */,
+				F58931F28B655B0332B9CCA7 /* SRReview.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A19BF762DD9A0F2DE0156AAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BE275D1BE19B3949A32DEBB /* CzechDrive.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A7A29758F1A51D821AFA4F9D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CDE2FB0340DBC5E7BF0EB346 /* questions.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CE5F5779A212C1C982D60EB4 = {
+			isa = PBXGroup;
+			children = (
+				5395D1C6EC7C23452DC6E1EF /* CzechDrive */,
+				A19BF762DD9A0F2DE0156AAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D48831A8D7B66A6684B0CC9A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				22DB73735DD73FB187E052A4 /* ContentView.swift */,
+				B14E34ABEBF7DE66056044B8 /* JournalView.swift */,
+				8F6A3C85772FCEB3465C9A38 /* QuizView.swift */,
+				07C2B39818F7E34D25270CA7 /* ResultView.swift */,
+				440E4A38595CE3DF3B9982FD /* RomanView.swift */,
+				BB9DC6569961B04A4B345DC8 /* SettingsView.swift */,
+				76A9C3D79733958105A1A019 /* ShaderView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		ECDFBAC2276EB746F28BADB3 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				CA47B15829D7EF903FB15C42 /* AppIcon.swift */,
+				50962577B46267BFC463476D /* AppSettings.swift */,
+				5655296F4EF5E7E0E2D87E74 /* DesignTokens.swift */,
+				A8B1F70C83CBD45BBB32BE5C /* Persistence.swift */,
+				135FF68BD78DEA18A87AD097 /* RWComponents.swift */,
+				F536260ECC8BB6A7A5A9A08F /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		48A1728EF70B2774C6A1BC9E /* CzechDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F009F3448DE717907E897393 /* Build configuration list for PBXNativeTarget "CzechDrive" */;
+			buildPhases = (
+				FF16EB130DFB8C5B8C191D33 /* Sources */,
+				CA8C4685F1F436652A75A910 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CzechDrive;
+			packageProductDependencies = (
+			);
+			productName = CzechDrive;
+			productReference = 3BE275D1BE19B3949A32DEBB /* CzechDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6C2686728C1EE2DB2829FE79 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					48A1728EF70B2774C6A1BC9E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 796E4917D677852A0D81E30C /* Build configuration list for PBXProject "CzechDrive" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE5F5779A212C1C982D60EB4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A19BF762DD9A0F2DE0156AAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48A1728EF70B2774C6A1BC9E /* CzechDrive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA8C4685F1F436652A75A910 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4518965A95EF286F9DCBBCAE /* Assets.xcassets in Resources */,
+				A89AC21699AB395868E6E71D /* LaunchScreen.storyboard in Resources */,
+				0E6AC98864AFA905C7969225 /* questions.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF16EB130DFB8C5B8C191D33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B509007B14C542EBFF9CB435 /* AppIcon.swift in Sources */,
+				6F026F7232C5DF38FAF3F022 /* AppSettings.swift in Sources */,
+				4056B301DE2F4DF8082546FA /* ContentView.swift in Sources */,
+				747075BDDE883F0DA18039E9 /* CzechDriveApp.swift in Sources */,
+				71822B57076F6DFBC438F23E /* DataImporter.swift in Sources */,
+				1AC220D5B4DBDDCD1BE3C614 /* DesignTokens.swift in Sources */,
+				D4C73F1CB68EC066187302BB /* JournalView.swift in Sources */,
+				394FBA2DEC3D2905DF45FC39 /* Persistence.swift in Sources */,
+				98A6A9D71FB503754814339C /* Question.swift in Sources */,
+				C6C2335103C79779BB758F96 /* QuizEngine.swift in Sources */,
+				6A3FF4FEE56F9F3F3893102E /* QuizSession.swift in Sources */,
+				C2169439F854911BEDE1AE07 /* QuizShaders.metal in Sources */,
+				3577BA49863EF63FC021D40E /* QuizView.swift in Sources */,
+				BDFC8BCCBBD19690EF521B74 /* RWComponents.swift in Sources */,
+				31302A61EDFF18E1C51B9A56 /* ResultView.swift in Sources */,
+				6C6A2FAA20127316FE19B1C6 /* RomanView.swift in Sources */,
+				0BA394E0BDC9EC2CC205723D /* SRReview.swift in Sources */,
+				F6DDB5A6692E21D6014171E9 /* SRScheduler.swift in Sources */,
+				A83AA33BC29B7324C2E8F84E /* SettingsView.swift in Sources */,
+				08F73C5713AD20CA4974D97C /* ShaderView.swift in Sources */,
+				30F4299CC0426A0D98C87A4B /* Theme.swift in Sources */,
+				775D9D3E359D691BDC436606 /* Translator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4A123F99D3DEBE6B13BBD2F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 95MF6RX2GK;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CzechDrive/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		61209EBD7C013DDDEBB2B160 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.czechdrive.app;
+				PRODUCT_NAME = CzechDrive;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D4450C9E921E2013BD6FE3AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.czechdrive.app;
+				PRODUCT_NAME = CzechDrive;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DC43C865B3BAA8E4F3E38D09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 95MF6RX2GK;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CzechDrive/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		796E4917D677852A0D81E30C /* Build configuration list for PBXProject "CzechDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4450C9E921E2013BD6FE3AE /* Debug */,
+				61209EBD7C013DDDEBB2B160 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F009F3448DE717907E897393 /* Build configuration list for PBXNativeTarget "CzechDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A123F99D3DEBE6B13BBD2F1 /* Debug */,
+				DC43C865B3BAA8E4F3E38D09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6C2686728C1EE2DB2829FE79 /* Project object */;
+}

@@ -1,0 +1,112 @@
+# Flowdeck CLI Configuration for CzechDrive
+# Workflow orchestration: build, test, deploy
+
+project:
+  name: CzechDrive
+  version: 1.0.0
+  platform: ios
+  language: swift
+  bundle_id: com.czechdrive.app
+  device: senik
+
+workflows:
+  # Local development - build and run on simulator
+  dev:
+    description: "Local development build and test"
+    steps:
+      - name: "Generate questions"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Build package"
+        command: "cd CzechDrive && swift build"
+      - name: "Run tests"
+        command: "cd CzechDrive && swift test"
+      - name: "Maestro E2E"
+        command: "maestro test maestro/"
+    env:
+      DEVELOPMENT: true
+
+  # Device deployment - build and install on 'senik'
+  device:
+    description: "Build and deploy to senik iOS device"
+    steps:
+      - name: "Generate data"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Generate icons"
+        command: "bash scripts/generate_icons.sh"
+      - name: "Build for device"
+        command: "bash scripts/build_for_device.sh"
+      - name: "Verify install"
+        command: "echo 'Check your device senik for CzechDrive app'"
+    env:
+      DEPLOYMENT: true
+      DEVICE: senik
+
+  # Simulator run
+  sim:
+    description: "Quick simulator build and run"
+    steps:
+      - name: "Generate data"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Run simulator"
+        command: "bash scripts/run_simulator.sh"
+    env:
+      SIMULATOR: true
+
+  # CI workflow
+  ci:
+    description: "Continuous integration pipeline"
+    steps:
+      - name: "Lint"
+        command: "cd CzechDrive && swift package resolve && swift build"
+      - name: "Unit tests"
+        command: "cd CzechDrive && swift test --parallel"
+      - name: "Generate data"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Archive"
+        command: "cd CzechDrive && xcodebuild -scheme CzechDrive -archivePath build/CzechDrive.xcarchive archive"
+    env:
+      CI: true
+
+  # Release workflow
+  release:
+    description: "Production release build"
+    steps:
+      - name: "Clean"
+        command: "cd CzechDrive && swift package clean"
+      - name: "Generate data"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Build release"
+        command: "cd CzechDrive && swift build -c release"
+      - name: "Run full test suite"
+        command: "cd CzechDrive && swift test && maestro test maestro/"
+      - name: "Tag version"
+        command: "git tag -a v$(cat .openspec/config.json | grep version | cut -d'\"' -f4) -m 'Release'"
+    env:
+      RELEASE: true
+
+  # Data refresh workflow
+  refresh:
+    description: "Refresh Czech driving test data"
+    steps:
+      - name: "Scrape latest questions"
+        command: "python3 scripts/scrape_czech_driving.py"
+      - name: "Validate JSON"
+        command: "python3 -c 'import json; json.load(open(\"CzechDrive/CzechDrive/Resources/questions.json\"))'"
+      - name: "Git commit"
+        command: "git add CzechDrive/CzechDrive/Resources/questions.json && git commit -m 'data: refresh questions' || true"
+
+stages:
+  - dev
+  - device
+  - ci
+  - release
+
+hooks:
+  pre_dev:
+    - "echo '🚗 Starting CzechDrive dev workflow...'"
+  pre_device:
+    - "echo '📱 Connecting to device: senik...'"
+    - "echo 'Make sure your iPhone is plugged in and unlocked'"
+  post_device:
+    - "echo '✅ CzechDrive deployed to senik'"
+    - "echo 'If not auto-installed, trust the developer cert in Settings > General > VPN & Device Management'"

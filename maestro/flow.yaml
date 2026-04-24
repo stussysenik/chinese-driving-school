@@ -1,0 +1,18 @@
+appId: com.czechdrive.app
+---
+# CzechDrive smoke flow for the current bilingual study shell
+- launchApp
+- assertVisible: "CzechDrive"
+- assertVisible: "Tap fast. See the answer."
+- tapOn: "Tinder"
+- tapOn: "Pravidla provozu"
+- tapOn: "All questions"
+- assertVisible: "Tinder Mode"
+- tapOn: "Tap to reveal"
+- assertVisible: "Knew It"
+- tapOn: "Knew It"
+- tapOn: "Done"
+- tapOn: "Progress"
+- assertVisible: "Mood"
+- tapOn: "Reference"
+- assertVisible: "Reference"

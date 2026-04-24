@@ -1,0 +1,27 @@
+name: CzechDrive
+options:
+  createIntermediateGroups: true
+settings:
+  base:
+    PRODUCT_NAME: CzechDrive
+    PRODUCT_BUNDLE_IDENTIFIER: com.czechdrive.app
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+targets:
+  CzechDrive:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: CzechDrive
+        excludes:
+          - Info.plist
+    info:
+      path: CzechDrive/Info.plist
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: Q7M42X7722
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: 6.0

@@ -1,0 +1,23 @@
+appId: com.czechdrive.app
+---
+# Roman Mode-specific tests
+
+- launchApp
+- tapOn: "ROMAN"
+
+# Test manuscript navigation
+- assertVisible: "Manuscript"
+- tapOn: "Part I"
+- assertVisible: "Part I"
+
+# Test manuscript format toggle
+- tapOn: "MS"
+- assertVisible: "MS"
+
+# Test tracker panel
+- tapOn: "chart.bar"
+- assertVisible: "Progress"
+
+# Test back to chapters
+- tapOn: "CHAPTERS"
+- assertVisible: "Test"

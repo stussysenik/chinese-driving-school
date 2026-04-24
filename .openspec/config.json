@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "project": "CzechDrive",
+  "description": "Czech driving school examination app with SwiftUI, SM-2 spaced repetition, Metal shaders, and CoreML translation",
+  "language": "swift",
+  "platform": "ios",
+  "min_deployment": "18.0"
+}

@@ -1,0 +1,20 @@
+appId: com.czechdrive.app
+---
+# Journal Mode-specific tests
+
+- launchApp
+- tapOn: "JOURNAL"
+
+# Test mood selection
+- tapOn: "🤓"
+- tapOn: "Focused"
+- assertVisible: "Focused"
+
+# Test calendar navigation
+- tapOn: "chevron.down"
+- tapOn: "Calendar"
+- tapOn: "chevron.right"
+
+# Test empty state
+- assertVisible: "No sessions today"
+- assertVisible: "Take a quiz!"
